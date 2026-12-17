@@ -30,6 +30,10 @@ namespace MovieAPI.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("ImageURL")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
                     b.Property<double>("Rating")
                         .HasColumnType("float");
 
@@ -48,30 +52,34 @@ namespace MovieAPI.Migrations
                         new
                         {
                             Id = 1,
+                            ImageURL = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwIBD4v3-aa6rNJ69KaaLp--xlx2lrM91ffX2Z5vvZU2Tglde2TOHSuWs&s=10",
                             Rating = 4.5,
-                            ReleaseDate = new DateTime(2026, 12, 16, 10, 27, 50, 833, DateTimeKind.Local).AddTicks(7712),
-                            Title = " Movie 1"
+                            ReleaseDate = new DateTime(2026, 12, 17, 15, 28, 25, 313, DateTimeKind.Local).AddTicks(9210),
+                            Title = "Inesteller"
                         },
                         new
                         {
                             Id = 2,
+                            ImageURL = "https://image.tmdb.org/t/p/original/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
                             Rating = 2.5,
-                            ReleaseDate = new DateTime(2026, 12, 16, 10, 27, 50, 833, DateTimeKind.Local).AddTicks(7735),
-                            Title = " Movie 1"
+                            ReleaseDate = new DateTime(2026, 12, 17, 15, 28, 25, 313, DateTimeKind.Local).AddTicks(9224),
+                            Title = "Fight Club"
                         },
                         new
                         {
                             Id = 3,
+                            ImageURL = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe9pV-De1DIX3NoGsIcOwhSttTp1Y59ri6bBDsnfJrSV2vmy_SJLi-A4o&s=10",
                             Rating = 3.5,
-                            ReleaseDate = new DateTime(2026, 12, 16, 10, 27, 50, 833, DateTimeKind.Local).AddTicks(7737),
-                            Title = " Movie 3"
+                            ReleaseDate = new DateTime(2026, 12, 17, 15, 28, 25, 313, DateTimeKind.Local).AddTicks(9226),
+                            Title = "The Matrix"
                         },
                         new
                         {
                             Id = 4,
+                            ImageURL = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSxY15VO2DGSxS9p-W24SlqJsU8-AnaALIrrUFH8jDDNg&s=10",
                             Rating = 4.5,
-                            ReleaseDate = new DateTime(2026, 12, 16, 10, 27, 50, 833, DateTimeKind.Local).AddTicks(7739),
-                            Title = " Movie 4"
+                            ReleaseDate = new DateTime(2026, 12, 17, 15, 28, 25, 313, DateTimeKind.Local).AddTicks(9228),
+                            Title = "Ninja Assassin"
                         });
                 });
 #pragma warning restore 612, 618

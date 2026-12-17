@@ -16,5 +16,7 @@ namespace MovieAPI.Models
         [Required]
         public double Rating { get; set; }
 
+        public string ImageURL { get; set; }
+
     }
 }

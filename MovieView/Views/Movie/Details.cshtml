@@ -1,4 +1,10 @@
 ﻿@model MovieViewModel
 
 <h1 class="text-xl-center text-primary">@Model.Title</h1>
-<h1 class="text-xl-center text-primary">Model Title</h1>
+<div>
+    <img src="@Model.ImageURL" class="card-img" height="450px" width="150px">
+    <p>Rating : @Model.Rating</p>
+    <p>Release Date : @Model.ReleaseDate</p>
+</div>
+
+

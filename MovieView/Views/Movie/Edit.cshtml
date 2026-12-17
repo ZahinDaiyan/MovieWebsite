@@ -2,22 +2,29 @@
 
 <form asp-controller="Movie" asp-action="Edit" method="post">
 
-  <label asp-for="Title"></label>
-  <input asp-for="Title" />
-  <span asp-validation-for="Title" class="text-danger"></span>
-  <br /> <br />
+        <div class="col-md-7">
+          <label asp-for="Title"></label>
+          <input asp-for="Title" />
+          <span asp-validation-for="Title" class="text-danger"></span>
+          <br /> <br />
 
-  <label asp-for="ReleaseDate"></label>
-  <input asp-for="ReleaseDate" type="date" />
-  <span asp-validation-for="ReleaseDate" class="text-danger"></span>
-  <br /> <br />
+          <label asp-for="ReleaseDate"></label>
+          <input asp-for="ReleaseDate" type="date" />
+          <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+          <br /> <br />
 
-  <label asp-for="Rating"></label>
-  <input asp-for="Rating" />
-  <span asp-validation-for="Rating" class="text-danger"></span>
-  <br /> <br />
+          <label asp-for="Rating"></label>
+          <input asp-for="Rating" />
+          <span asp-validation-for="Rating" class="text-danger"></span>
+          <br /> <br />
 
-  <input type="submit" />
+          <label asp-for="ImageURL"></label>
+          <input asp-for="ImageURL" />
+          <span asp-validation-for="ImageURL" class="text-danger"></span>
+          <br /> <br />
 
+          <input type="submit" />
+
+    </div>
 
 </form>
